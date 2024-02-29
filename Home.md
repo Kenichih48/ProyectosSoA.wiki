@@ -7,3 +7,11 @@ A continuación se encuentra una breve descripción de las secciones:
 * Parámetros y uso: Manual de usuario y descripción de entradas y salidas.
 * Resultados de Swagger: Corridas de prueba que demuestran cómo se desempeña el API al usar swagger.
 * Mejoras y recomendaciones: Aspectos que el equipo consideró como pertinentes para mejorar respecto a la arquitectura empleada.
+
+## Miembros del grupo
+
+* Anthony Chaves Achoy
+* Kenichi Hayakawa Bolaños
+* Marcos Gonzalez Araya
+* Jose Antonio Retana Corrales
+* David De La Hoz Aguirre
