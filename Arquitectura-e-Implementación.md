@@ -8,7 +8,6 @@ Conectando nuevamente con el punto anterior, con el fin de que el API no funcion
 Para este caso utilizamos el patrón de diseño “Adapter”, orientado a, tal y como su nombre indica, generar conjuntos de datos útiles para cierta funcionalidad a partir de las entradas. Esto se observa principalmente en la adaptación para la IA y el endpoint externo.
 ## Organización/layout de los proyectos de código
 La estructura es monolítica.
-## Los argumentos que recibe y responder el API
-Se realiza una llamada de tipo GET, con tres keys relacionados a la comida y a su tipo (plato principal, postre, bebida) y el endpoint deseado, con el fin de obtener las otras dos recomendaciones (más información en la sección de uso). 
-##Diagramas de C4 (Niveles 1-3)
+
+## Diagramas de C4 (Niveles 1-3)
 
