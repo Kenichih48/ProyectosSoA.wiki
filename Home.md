@@ -8,7 +8,7 @@ A continuación se encuentra una breve descripción de las secciones:
 * Resultados de Swagger: Corridas de prueba que demuestran cómo se desempeña el API al usar swagger.
 * Mejoras y recomendaciones: Aspectos que el equipo consideró como pertinentes para mejorar respecto a la arquitectura empleada.
 
-## Miembros del grupo
+# Miembros del grupo
 
 * Anthony Chaves Achoy
 * Kenichi Hayakawa Bolaños
