@@ -14,5 +14,7 @@ La estructura es monolítica.
 ### Primer nivel
 ![](https://github.com/Kenichih48/ProyectosSoA/blob/main/Images/1st-lvl-diagram.png)
 ### Segundo nivel
-
+![](https://github.com/Kenichih48/ProyectosSoA/blob/main/Images/2st-lvl-diagram.png)
 ### Tercer nivel
+![](https://github.com/Kenichih48/ProyectosSoA/blob/main/Images/3rd-lvl-diagrampng.png)
+![](https://github.com/Kenichih48/ProyectosSoA/blob/main/Images/3rd-lvl-diagram-2.png)
