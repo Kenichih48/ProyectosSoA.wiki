@@ -11,3 +11,8 @@ La estructura es monolítica.
 
 ## Diagramas de C4 (Niveles 1-3)
 
+### Primer nivel
+
+### Segundo nivel
+
+### Tercer nivel
