@@ -21,14 +21,18 @@ En todos los casos se retorna un JSON organizado de la siguiente forma:
 Ejemplo:
 
 Request:
+
 GetMeal()
+
 tipo: dish
+
 comida: steak fajitas
 
 Response:
+`
 {
   "status_code": 200,
   "status": "success",
   "data": "{"drink":"Soda","dessert":"Key Lime Pie"}"
 }
-
+`
