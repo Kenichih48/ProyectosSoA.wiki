@@ -1,4 +1,4 @@
-El API con el que interactúa el usuario contiene siempre la misma estructura, pero hay distintos métodos dependiendo de lo que este desee obtener con base en su entrada, primero revisemos los parámetros a enviar como keys en el método:
+El API con el que interactúa el usuario contiene siempre la misma estructura, pero hay distintos métodos GET dependiendo de lo que este desee obtener con base en su entrada, primero revisemos los parámetros a enviar como keys en el método:
 * Id: En este caso hace referencia al endpoint deseado para la respuesta del API, por lo que hay una selección con “0”, “1” y “2”, correspondientes a Data Pull, IA o Endpoint Externo.
 * comida: El string de la comida solicitada.
 * tipo: El tipo de comida, restringido a “dish”, “drink” y “dessert”, referenciando al tipo de comida del punto anterior.
