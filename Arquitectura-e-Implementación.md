@@ -12,7 +12,7 @@ La estructura es monolítica.
 ## Diagramas de C4 (Niveles 1-3)
 
 ### Primer nivel
-
+![](https://github.com/Kenichih48/ProyectosSoA/blob/main/Images/1st-lvl-diagram.png)
 ### Segundo nivel
 
 ### Tercer nivel
