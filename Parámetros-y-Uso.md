@@ -17,3 +17,18 @@ En todos los casos se retorna un JSON organizado de la siguiente forma:
 * data: Los datos de los platillos recomendados según la entrada con formato dish:”fish and chips”.
 * status_code: Código del status generado según el procesamiento dado.
 * status: Explicación del status obtenido.
+
+Ejemplo:
+
+Request:
+GetMeal()
+tipo: dish
+comida: steak fajitas
+
+Response:
+{
+  "status_code": 200,
+  "status": "success",
+  "data": "{"drink":"Soda","dessert":"Key Lime Pie"}"
+}
+
