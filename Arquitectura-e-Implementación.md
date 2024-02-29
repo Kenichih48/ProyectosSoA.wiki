@@ -9,4 +9,4 @@ Para este caso utilizamos el patrón de diseño “Adapter”, orientado a, tal 
 ## Organización/layout de los proyectos de código
 La estructura es monolítica.
 ## Los argumentos que recibe y responder el API
-Se realiza una llamada de tipo GET, con tres keys relacionados a la comida y a su tipo (plato principal, postre, bebida) y el endpoint deseado, con el fin de obtener las otras dos recomendaciones. 
+Se realiza una llamada de tipo GET, con tres keys relacionados a la comida y a su tipo (plato principal, postre, bebida) y el endpoint deseado, con el fin de obtener las otras dos recomendaciones (más información en la sección de uso). 
