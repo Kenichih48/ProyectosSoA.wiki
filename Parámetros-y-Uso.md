@@ -18,6 +18,10 @@ En todos los casos se retorna un JSON organizado de la siguiente forma:
 * status_code: Código del status generado según el procesamiento dado.
 * status: Explicación del status obtenido.
 
+
+Link de la api: [https://myservice.azurewebsites.net](https://myservice.azurewebsites.net)
+
+
 Ejemplo:
 
 Request:
