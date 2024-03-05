@@ -87,12 +87,22 @@ Base de datos:
 
 
 Además de esto, se presentan los códigos de error respectivos para cada situación:
+
 Error 452: Id is empty
+
 Error 453: Comida1 is empty
+
 Error 454: Tipo1 is empty
+
 Error 455: Tipo2 is empty while Comida2 is not
+
 Error 456: Comida2 is empty while Tipo2 is not
+
 Error 512: Requested menu item does not exist
+
 Error 513: Error With OpenAI request
+
 Error 514: Error with External Endpoint request
+
 Error 515: Set with both items does not exist
+
