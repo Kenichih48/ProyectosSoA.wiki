@@ -42,6 +42,7 @@ Response:
 `
 
 Base de datos:
+[
   {
     "dish": "Spaghetti Carbonara",
     "drink": "Lemonade",
@@ -97,3 +98,4 @@ Base de datos:
       "dessert": "Cannoli"
 
   }
+]
