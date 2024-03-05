@@ -42,30 +42,36 @@ Response:
 `
 
 Base de datos:
-[
+`
   {
     "dish": "Spaghetti Carbonara",
     "drink": "Lemonade",
     "dessert": "Tiramisu"
   },
-
+`
+`
   {
       "dish": "Grilled Salmon",
       "drink": "Iced Tea",
       "dessert": "Cheesecake"
   },
+`
+`
 
   {
       "dish": "Chicken Alfredo",
       "drink": "Orange Juice",
       "dessert": "Chocolate Mousse"
   },
-
+`
+`
   {
       "dish": "Steak Frites",
       "drink": "Soda",
       "dessert": "Key Lime Pie"
   },
+`
+`
 
   {
       "dish": "Vegetable Stir-Fry",
@@ -73,32 +79,40 @@ Base de datos:
       "dessert": "Fruit Sorbet"
 
   },
-
+`
+`
   {
     
       "dish": "Margherita Pizza",
       "drink": "Sparkling Water",
       "dessert": "Gelato"
   },
-
+`
+`
   {
 
       "dish": "Beef Tacos",
       "drink": "Margarita",
       "dessert": "Churros"
   },
+`
+`
 
   {
       "dish": "Sushi",
       "drink": "Sake",
       "dessert": "Mochi Ice Cream"
   },
+`
+`
 
   {
     "dish": "BBQ Ribs",
     "drink": "Root Beer",
     "dessert": "Apple Pie"
   },
+`
+`
 
   {
 
@@ -107,4 +121,4 @@ Base de datos:
       "dessert": "Cannoli"
 
   }
-]
+`
