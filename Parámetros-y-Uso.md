@@ -26,7 +26,7 @@ Ejemplo:
 
 Request:
 
-GetMeal()
+GetFullMeal()
 
 tipo: dish
 
@@ -40,3 +40,6 @@ Response:
   "data": "{"drink":"Soda","dessert":"Key Lime Pie"}"
 }
 `
+
+Base de datos:
+``
